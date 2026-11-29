@@ -1772,7 +1772,14 @@
     "ending": "moving",
     "media_id": "18142719217625819",
     "posted_at_utc": "2026-11-28T18:31:42",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 0,
+     "kw": 0,
+     "age_h": 28.4
+    }
    }
   ],
   "pick": "story",
@@ -1834,7 +1841,14 @@
     "ending": "moving",
     "media_id": "18226328491340915",
     "posted_at_utc": "2026-11-28T18:32:48",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 5,
+     "views": 658,
+     "kw": 0,
+     "age_h": 28.4
+    }
    }
   ],
   "pick": "story",
@@ -1858,7 +1872,14 @@
     "ending": "moving",
     "media_id": "18136648397507730",
     "posted_at_utc": "2026-11-28T18:34:22",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 1,
+     "views": 753,
+     "kw": 0,
+     "age_h": 28.3
+    }
    },
    {
     "v": "B",
@@ -1942,7 +1963,10 @@
     "caption": "Comment the word \"MOVING\" on this post and I'll send you a calculator that shows what you'd actually walk away with when you sell, after every fee and payoff \ud83d\udc47\n\nCelina and Prosper sit on the east side of what will be a six lane new freeway to connect with the Dallas North Tollway.\n\nThe Denton County Outer Loop is a planned six-lane freeway, mostly on new ground, running about 23 miles from I-35 east to the Dallas North Tollway extension being built at Celina and Prosper. Denton County and TxDOT are weighing four routes.\n\nDenton City Council tied 3-3 on October 27, 2026 and endorsed no route. TxDOT plans to recommend its preferred alignment by the end of 2026 and select the route in 2027. The project notice says it could require more right of way and displace homes and buildings.\n\nYou can see all four maps and comment at DentonCountyOuterLoop.com.\n\nHolden Berg, Pax Realty - Holden Berg Homes\nCall or text 260-570-5151\n\nMaps: Denton County and TxDOT (DentonCountyOuterLoop.com). Photos: Wikimedia Commons",
     "trial_at_utc": "2026-11-29T17:00:00",
     "keyword": "MOVING",
-    "ending": "moving"
+    "ending": "moving",
+    "media_id": "18154319710554085",
+    "posted_at_utc": "2026-11-29T22:54:59",
+    "landed_as_trial": true
    },
    {
     "v": "B",
