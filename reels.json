@@ -1680,7 +1680,14 @@
     "ending": "moving",
     "media_id": "17961566736018106",
     "posted_at_utc": "2026-11-27T18:59:25",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 0,
+     "kw": 0,
+     "age_h": 29.0
+    }
    }
   ],
   "pick": "story",
@@ -1723,7 +1730,14 @@
     "ending": "moving",
     "media_id": "18153228214630020",
     "posted_at_utc": "2026-11-27T19:00:26",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 153,
+     "kw": 0,
+     "age_h": 29.0
+    }
    },
    {
     "v": "C",
@@ -1778,7 +1792,14 @@
     "ending": "moving",
     "media_id": "18062998532800037",
     "posted_at_utc": "2026-11-27T19:01:26",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 146,
+     "kw": 0,
+     "age_h": 29.0
+    }
    },
    {
     "v": "C",
