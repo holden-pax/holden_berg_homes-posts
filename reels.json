@@ -1718,6 +1718,11 @@
      "views": 210,
      "kw": 0,
      "age_h": 25.2
+    },
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 210
     }
    },
    {
@@ -1737,6 +1742,11 @@
      "views": 0,
      "kw": 0,
      "age_h": 27.2
+    },
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 0
     }
    },
    {
@@ -1756,6 +1766,11 @@
      "views": 0,
      "kw": 0,
      "age_h": 29.0
+    },
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 0
     }
    }
   ],
@@ -1763,8 +1778,16 @@
   "keyword": "MOVING",
   "trials_ok": true,
   "main_at_utc": "2026-12-02T02:00:00",
-  "main": {},
-  "added": "2026-11-13"
+  "main": {
+   "why": "views",
+   "done": true,
+   "winner": "A",
+   "media_id": "18119947979023672",
+   "posted_at_utc": "2026-12-02T02:31:12",
+   "result": "posted to the main feed"
+  },
+  "added": "2026-11-13",
+  "files_deleted": true
  },
  {
   "slug": "frisco-rolater-dog-park",
@@ -1956,7 +1979,14 @@
     "ending": "moving",
     "media_id": "18072564926716607",
     "posted_at_utc": "2026-11-30T15:30:47",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 0,
+     "kw": 0,
+     "age_h": 34.9
+    }
    }
   ],
   "pick": "story",
@@ -2008,7 +2038,10 @@
     "caption": "Comment the word \"MOVING\" on this post and I'll send you a calculator that shows what you'd actually walk away with when you sell, after every fee and payoff \ud83d\udc47\n\nUS 380 is often compared to Rainbow Road in Mario Kart. Hopefully with state funding that's recently been granted, it'll get upgraded to be a little bit less congested and a little bit less hectic.\n\nTxDOT's 2027 Unified Transportation Program includes $435 million to widen US 380 from six to eight lanes with continuous frontage roads from Coit Road to University Drive, Community Impact reported November 10, 2026.\n\nIt also lists $38.23 million toward a new eight-lane freeway around north McKinney along the Bloomdale Road corridor and $39.95 million for a new Spur 399 alignment from US 75 to US 380. The US 380 and University Drive intersection was the 52nd most congested roadway in Texas in 2025.\n\nTxDOT notes the 10-year plan is a plan, not a final allocation of funds.\n\nHolden Berg, Pax Realty - Holden Berg Homes\nCall or text 260-570-5151\n\nPhotos: Community Impact, TxDOT, Wikimedia Commons",
     "trial_at_utc": "2026-12-01T15:00:00",
     "keyword": "MOVING",
-    "ending": "moving"
+    "ending": "moving",
+    "media_id": "18236676817322221",
+    "posted_at_utc": "2026-12-02T02:26:32",
+    "landed_as_trial": true
    }
   ],
   "pick": "story",
@@ -2060,7 +2093,10 @@
     "caption": "Comment the word \"MOVING\" on this post and I'll send you a calculator that shows what you'd actually walk away with when you sell, after every fee and payoff \ud83d\udc47\n\nDecember 31st is TxDOT's goal in finalizing a proposal for the new freeway to cut through Denton County and connect with the Dallas North Tollway.\n\nThe Denton County Outer Loop is a planned six-lane freeway, mostly on new ground, running about 23 miles from I-35 east to the Dallas North Tollway extension being built at Celina and Prosper. Denton County and TxDOT are weighing four routes.\n\nDenton City Council tied 3-3 on October 27, 2026 and endorsed no route. TxDOT plans to recommend its preferred alignment by the end of 2026 and select the route in 2027. The project notice says it could require more right of way and displace homes and buildings.\n\nYou can see all four maps and comment at DentonCountyOuterLoop.com.\n\nHolden Berg, Pax Realty - Holden Berg Homes\nCall or text 260-570-5151\n\nMaps: Denton County and TxDOT (DentonCountyOuterLoop.com). Photos: Wikimedia Commons",
     "trial_at_utc": "2026-12-01T16:00:00",
     "keyword": "MOVING",
-    "ending": "moving"
+    "ending": "moving",
+    "media_id": "18011113103990229",
+    "posted_at_utc": "2026-12-02T02:28:29",
+    "landed_as_trial": true
    }
   ],
   "pick": "story",
@@ -2081,7 +2117,10 @@
     "caption": "Comment the word \"MOVING\" on this post and I'll send you a calculator that shows what you'd actually walk away with when you sell, after every fee and payoff \ud83d\udc47\n\nAllen City Council voted on November 10th to turn the old police station on McDermott Drive into offices.\n\nAllen City Council approved a $227,550 contract on November 10, 2026 to design the remodel of the former police headquarters at 205 W. McDermott Drive, built in 1988, for the city's finance and engineering departments. Plans include 61 workstations and demolishing the former jail.\n\nPolice move into the new $97.1 million, 103,000-square-foot headquarters on Century Parkway, between City Hall and the post office, in March 2027. Voters approved an $83 million bond for it in 2023.\n\nThe typical Allen home sold for $499,000 over the last 12 months.\n\nHolden Berg, Pax Realty - Holden Berg Homes\nCall or text 260-570-5151\n\nSales data from NTREIS, deemed reliable but not guaranteed.\n\nPhotos: Community Impact, City of Allen, Allen Police Department, Local Profile",
     "trial_at_utc": "2026-12-01T17:00:00",
     "keyword": "MOVING",
-    "ending": "moving"
+    "ending": "moving",
+    "media_id": "18083338979401871",
+    "posted_at_utc": "2026-12-02T02:29:13",
+    "landed_as_trial": true
    },
    {
     "v": "B",
