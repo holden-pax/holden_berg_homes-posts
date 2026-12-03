@@ -2029,7 +2029,14 @@
     "ending": "moving",
     "media_id": "18034302278880589",
     "posted_at_utc": "2026-12-01T06:09:15",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 1,
+     "likes": 15,
+     "views": 1253,
+     "kw": 0,
+     "age_h": 42.9
+    }
    },
    {
     "v": "C",
@@ -2084,7 +2091,14 @@
     "ending": "moving",
     "media_id": "18123755179983034",
     "posted_at_utc": "2026-12-01T06:10:17",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 9,
+     "views": 859,
+     "kw": 0,
+     "age_h": 42.9
+    }
    },
    {
     "v": "C",
@@ -2129,7 +2143,10 @@
     "caption": "Comment the word \"MOVING\" on this post and I'll send you a calculator that shows what you'd actually walk away with when you sell, after every fee and payoff \ud83d\udc47\n\nYour next call to Allen Police in 2027 goes to a brand new building because the department moves to Century Parkway in March of 2027.\n\nAllen City Council approved a $227,550 contract on November 10, 2026 to design the remodel of the former police headquarters at 205 W. McDermott Drive, built in 1988, for the city's finance and engineering departments. Plans include 61 workstations and demolishing the former jail.\n\nPolice move into the new $97.1 million, 103,000-square-foot headquarters on Century Parkway, between City Hall and the post office, in March 2027. Voters approved an $83 million bond for it in 2023.\n\nThe typical Allen home sold for $499,000 over the last 12 months.\n\nHolden Berg, Pax Realty - Holden Berg Homes\nCall or text 260-570-5151\n\nSales data from NTREIS, deemed reliable but not guaranteed.\n\nPhotos: Community Impact, City of Allen, Allen Police Department, Local Profile",
     "trial_at_utc": "2026-12-02T15:00:00",
     "keyword": "MOVING",
-    "ending": "moving"
+    "ending": "moving",
+    "media_id": "18655757473022162",
+    "posted_at_utc": "2026-12-03T01:07:12",
+    "landed_as_trial": true
    },
    {
     "v": "C",
@@ -2159,7 +2176,10 @@
     "caption": "Comment the word \"MOVING\" on this post and I'll send you a calculator that shows what you'd actually walk away with when you sell, after every fee and payoff \ud83d\udc47\n\n4.87 million dollars is going to Allen streets and alleys right now and crews are already on Stanford, Harrison, and Bel Air.\n\nAllen's $4.87 million 2026 Streets and Alleys Rehabilitation Project is repairing pavement on Stanford Drive south of Ridgemont Drive, Harrison Drive west of Jupiter Road and Bel Air Drive north of Westwood Court, with completion expected in March 2027.\n\nNext: a $233,190 repair of settled pavement at the west end of the Bethany Drive bridge, set to start in mid-November, and a $1.6 million East Bethany Drive asphalt overlay starting by April 15, 2027.\n\nHolden Berg, Pax Realty - Holden Berg Homes\nCall or text 260-570-5151\n\nPhotos: Community Impact, Wikimedia Commons",
     "trial_at_utc": "2026-12-02T16:00:00",
     "keyword": "MOVING",
-    "ending": "moving"
+    "ending": "moving",
+    "media_id": "18362469025216805",
+    "posted_at_utc": "2026-12-03T01:08:15",
+    "landed_as_trial": true
    },
    {
     "v": "B",
@@ -2198,7 +2218,10 @@
     "caption": "Comment the word \"MOVING\" on this post and I'll send you a calculator that shows what you'd actually walk away with when you sell, after every fee and payoff \ud83d\udc47\n\nAllen is changing the watering day for about one of every three homes in January. The first change to the schedule since 2011.\n\nAllen is changing its watering schedule for the first time since 2011. Starting in 2027, April through October watering hours move from 6 p.m.-10 a.m. to 6 p.m.-7 a.m., and about one third of homes get a new primary watering day.\n\nHand-held hoses, soaker hoses and drip zones are exempt, so foundations can be watered any time. The city expects to save about a million gallons a day of peak demand, and says this is the last change because Allen has less than 8% of its land left to develop.\n\nThe city plans to start telling residents about the change in December.\n\nHolden Berg, Pax Realty - Holden Berg Homes\nCall or text 260-570-5151\n\nPhotos: Community Impact, Wikimedia Commons",
     "trial_at_utc": "2026-12-02T17:00:00",
     "keyword": "MOVING",
-    "ending": "moving"
+    "ending": "moving",
+    "media_id": "18138425773665701",
+    "posted_at_utc": "2026-12-03T01:08:58",
+    "landed_as_trial": true
    },
    {
     "v": "B",
