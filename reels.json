@@ -1976,6 +1976,11 @@
      "views": 753,
      "kw": 0,
      "age_h": 28.3
+    },
+    "score": {
+     "comments": 0,
+     "likes": 1,
+     "views": 753
     }
    },
    {
@@ -1995,6 +2000,11 @@
      "views": 301,
      "kw": 0,
      "age_h": 37.6
+    },
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 304
     }
    },
    {
@@ -2014,6 +2024,11 @@
      "views": 0,
      "kw": 0,
      "age_h": 34.9
+    },
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 0
     }
    }
   ],
@@ -2021,8 +2036,16 @@
   "keyword": "MOVING",
   "trials_ok": true,
   "main_at_utc": "2026-12-05T02:00:00",
-  "main": {},
-  "added": "2026-11-19"
+  "main": {
+   "why": "views",
+   "done": true,
+   "winner": "A",
+   "media_id": "18089343422650851",
+   "posted_at_utc": "2026-12-05T03:08:08",
+   "result": "posted to the main feed"
+  },
+  "added": "2026-11-19",
+  "files_deleted": true
  },
  {
   "slug": "mckinney-us380-freeway",
@@ -2214,7 +2237,14 @@
     "ending": "moving",
     "media_id": "18119370407010085",
     "posted_at_utc": "2026-12-04T02:00:13",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 133,
+     "kw": 0,
+     "age_h": 25.1
+    }
    }
   ],
   "pick": "story",
@@ -2257,7 +2287,14 @@
     "ending": "moving",
     "media_id": "18115544510185261",
     "posted_at_utc": "2026-12-04T02:01:19",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 108,
+     "kw": 0,
+     "age_h": 25.1
+    }
    },
    {
     "v": "C",
@@ -2312,7 +2349,14 @@
     "ending": "moving",
     "media_id": "18127255100475954",
     "posted_at_utc": "2026-12-04T02:02:07",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 0,
+     "kw": 0,
+     "age_h": 25.1
+    }
    },
    {
     "v": "C",
@@ -2323,7 +2367,10 @@
     "keyword": "MOVING",
     "ending": "moving",
     "tries": 1,
-    "last_error": "Instagram could not process the video: Error: Media upload has failed with error code 2207085"
+    "last_error": "Instagram could not process the video: Error: Media upload has failed with error code 2207085",
+    "media_id": "18133115578937849",
+    "posted_at_utc": "2026-12-05T03:07:23",
+    "landed_as_trial": true
    }
   ],
   "pick": "story",
