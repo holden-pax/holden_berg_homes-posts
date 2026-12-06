@@ -2306,7 +2306,14 @@
     "ending": "moving",
     "media_id": "17958457056082653",
     "posted_at_utc": "2026-12-04T21:41:07",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 1,
+     "views": 116,
+     "kw": 0,
+     "age_h": 28.2
+    }
    }
   ],
   "pick": "story",
@@ -2394,7 +2401,14 @@
     "ending": "moving",
     "media_id": "18107791109413611",
     "posted_at_utc": "2026-12-04T21:48:46",
-    "landed_as_trial": true
+    "landed_as_trial": true,
+    "day1": {
+     "comments": 0,
+     "likes": 0,
+     "views": 112,
+     "kw": 0,
+     "age_h": 28.1
+    }
    },
    {
     "v": "B",
