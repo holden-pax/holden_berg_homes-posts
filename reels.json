@@ -2160,6 +2160,11 @@
      "views": 1301,
      "kw": 0,
      "age_h": 31.2
+    },
+    "score": {
+     "comments": 5,
+     "likes": 5,
+     "views": 1306
     }
    },
    {
@@ -2179,6 +2184,11 @@
      "views": 859,
      "kw": 0,
      "age_h": 42.9
+    },
+    "score": {
+     "comments": 0,
+     "likes": 9,
+     "views": 860
     }
    },
    {
@@ -2198,6 +2208,11 @@
      "views": 1020,
      "kw": 0,
      "age_h": 47.5
+    },
+    "score": {
+     "comments": 1,
+     "likes": 9,
+     "views": 1020
     }
    }
   ],
@@ -2205,8 +2220,16 @@
   "keyword": "MOVING",
   "trials_ok": true,
   "main_at_utc": "2026-12-07T02:00:00",
-  "main": {},
-  "added": "2026-11-21"
+  "main": {
+   "why": "views",
+   "done": true,
+   "winner": "A",
+   "media_id": "18136715314687005",
+   "posted_at_utc": "2026-12-07T09:51:37",
+   "result": "posted to the main feed"
+  },
+  "added": "2026-11-21",
+  "files_deleted": true
  },
  {
   "slug": "allen-police-hq-move",
