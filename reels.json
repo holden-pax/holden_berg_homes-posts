@@ -2436,6 +2436,11 @@
      "views": 129,
      "kw": 0,
      "age_h": 24.8
+    },
+    "score": {
+     "comments": 0,
+     "likes": 1,
+     "views": 129
     }
    },
    {
@@ -2455,6 +2460,11 @@
      "views": 0,
      "kw": 0,
      "age_h": 25.1
+    },
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 0
     }
    },
    {
@@ -2476,6 +2486,11 @@
      "views": 122,
      "kw": 0,
      "age_h": 31.2
+    },
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 123
     }
    }
   ],
@@ -2483,8 +2498,16 @@
   "keyword": "MOVING",
   "trials_ok": true,
   "main_at_utc": "2026-12-10T02:00:00",
-  "main": {},
-  "added": "2026-11-23"
+  "main": {
+   "why": "views",
+   "done": true,
+   "winner": "A",
+   "media_id": "18038095166907053",
+   "posted_at_utc": "2026-12-10T10:51:48",
+   "result": "posted to the main feed"
+  },
+  "added": "2026-11-23",
+  "files_deleted": true
  },
  {
   "slug": "celina-first-target",
