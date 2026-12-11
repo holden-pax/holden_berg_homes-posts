@@ -2530,6 +2530,11 @@
      "views": 112,
      "kw": 0,
      "age_h": 28.1
+    },
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 112
     }
    },
    {
@@ -2549,6 +2554,11 @@
      "views": 209,
      "kw": 0,
      "age_h": 28.7
+    },
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 209
     }
    },
    {
@@ -2568,6 +2578,11 @@
      "views": 0,
      "kw": 0,
      "age_h": 28.9
+    },
+    "score": {
+     "comments": 0,
+     "likes": 0,
+     "views": 2
     }
    }
   ],
@@ -2575,7 +2590,15 @@
   "keyword": "MOVING",
   "trials_ok": true,
   "main_at_utc": "2026-12-11T02:00:00",
-  "main": {},
-  "added": "2026-11-23"
+  "main": {
+   "why": "views",
+   "done": true,
+   "winner": "B",
+   "media_id": "18087258686565350",
+   "posted_at_utc": "2026-12-11T04:24:37",
+   "result": "posted to the main feed"
+  },
+  "added": "2026-11-23",
+  "files_deleted": true
  }
 ]
